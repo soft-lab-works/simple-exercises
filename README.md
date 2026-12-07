@@ -1,0 +1,2 @@
+# simple-exercises
+Daily practice
